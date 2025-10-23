@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact us Form</title>
+  <link rel="stylesheet" href="example.css">
+</head>
+<body>
+
+
+
+
+
+<form>
+<center><h1>Contact Us Form</h1></center>
+    <label>Name :</label>
+	<input type="text" id="name" placeholder="Enter your Name"><br><br>
+	
+	<label>Age :</label>
+	<input type="date" id="age" placeholder="Enter your Age"><br><br>
+	
+	<label>Email :</label>
+	<input type="email" id="email" placeholder="Enter your Email"><br><br>
+	
+	<label>Gender :</label>
+	<input type="radio" id="gender">
+	<label>Female</label>
+	<input type="radio" id="gender">
+	<label>Male</label><br><br>
+	
+	<label>Country :</label>
+    <select id="country">
+      <option value="">-- Select country --</option>
+      <option value="srilanka">Srilanka</option>
+	  <option value="america">America</option>
+	  <option value="japan">Japan</option>
+	  <option value="australia">Australia</option>
+    </select><br><br>
+	
+	<label>Subject :</label>
+	<input type="checkbox" id="subject">
+	<label>A</label>
+	<input type="checkbox" id="subject">
+	<label>B</label>
+	<input type="checkbox" id="subject">
+	<label>C</label><br><br>
+<center>	
+	<button type="submit">Submit</button>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	<button type="clear">Clear</button>
+</center>
+</form>
+
+<p id="course"></p>
+
+
+<script>
+document.getElementById("course").innerHTML="HND 114 SE";
+
+var x=100;
+var y=60;
+a=x+y;
+b=x-y;
+c=x/y;
+d=x*y;
+
+document.write(a);
+document.write("<br>");
+document.write(b);
+document.write("<br>");
+document.write(c);
+document.write("<br>");
+document.write(d);
+
+
+
+
+</script>
+
+</body>
+</html>
